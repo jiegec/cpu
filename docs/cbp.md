@@ -17,25 +17,31 @@ Glossary:
 
 Overview:
 
-| uArch              | PHR in bits          | T bits  | B bits  | footprint bits |
-|--------------------|----------------------|---------|---------|----------------|
-| Qualcomm Oryon     | `100*1 + 32*1 = 132` | T[31:2] | B[5:2]  | 30 + 4         |
-| Apple Firestorm    | `100*1 + 28*1 = 128` | T[31:2] | B[5:2]  | 30 + 4         |
-| Apple Icestorm     | `60*1 + 16*1 = 76`   | T[47:2] | B[5:2]  | 46 + 4         |
-| ARM Neoverse V3    | `264*2 = 528`        | T[11:2] | B[17:2] | 10             |
-| ARM Neoverse V2    | `264*2 = 528`        | T[11:2] | B[17:2] | 10             |
-| ARM Neoverse N2    | `64*3 = 192`         | T[7:2]  | B[14:2] | 3              |
-| ARM Neoverse V1    | `64*3 = 192`         | T[7:2]  | B[14:2] | 3              |
-| ARM Neoverse N1    | `48*3 = 144`         | T[7:2]  | B[8:2]  | 3              |
-| Intel Sunny Cove   | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
-| Intel Golden Cove  | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
-| Intel Raptor Cove  | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
-| Intel Redwood Cove | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
-| Intel Cascade Lake | `93*2 = 186`         | T[5:0]  | B[18:3] | 16             |
-| Intel Skylake      | `93*2 = 186`         | T[5:0]  | B[18:3] | 16             |
-| Intel Haswell      | `93*2 = 186`         | T[5:0]  | B[19:4] | 16             |
-| Intel Ivy Bridge   | `93*2 = 186`         | T[5:0]  | B[19:4] | 16             |
-| Loongson LA664     | `96*2 = 192`         | T[2:9]  | B[2:9]  | 4              |
+| uArch                       | PHR in bits          | T bits  | B bits  | footprint bits |
+|-----------------------------|----------------------|---------|---------|----------------|
+| Qualcomm Oryon              | `100*1 + 32*1 = 132` | T[31:2] | B[5:2]  | 30 + 4         |
+| Apple M1 P-Core (Firestorm) | `100*1 + 28*1 = 128` | T[31:2] | B[5:2]  | 30 + 4         |
+| Apple M2 P-Core (Avalanche) | `100*1 + 28*1 = 128` | T[31:2] | B[5:2]  | 30 + 4         |
+| Apple M3 P-Core             | `120*1 + 28*1 = 148` | T[31:2] | B[5:2]  | 30 + 4         |
+| Apple M4 P-Core             | `120*1 + 28*1 = 148` | T[31:2] | B[5:2]  | 30 + 4         |
+| Apple M1 E-Core (Icestorm)  | `60*1 + 16*1 = 76`   | T[47:2] | B[5:2]  | 46 + 4         |
+| Apple M2 E-Core (Blizzard)  | `60*1 + 16*1 = 76`   | T[47:2] | B[5:2]  | 46 + 4         |
+| Apple M3 E-Core             | `60*1 + 16*1 = 76`   | T[47:2] | B[5:2]  | 46 + 4         |
+| Apple M4 E-Core             | `60*1 + 16*1 = 76`   | T[47:2] | B[5:2]  | 46 + 4         |
+| ARM Neoverse V3             | `264*2 = 528`        | T[11:2] | B[17:2] | 10             |
+| ARM Neoverse V2             | `264*2 = 528`        | T[11:2] | B[17:2] | 10             |
+| ARM Neoverse N2             | `64*3 = 192`         | T[7:2]  | B[14:2] | 3              |
+| ARM Neoverse V1             | `64*3 = 192`         | T[7:2]  | B[14:2] | 3              |
+| ARM Neoverse N1             | `48*3 = 144`         | T[7:2]  | B[8:2]  | 3              |
+| Intel Sunny Cove            | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
+| Intel Golden Cove           | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
+| Intel Raptor Cove           | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
+| Intel Redwood Cove          | `194*2 = 388`        | T[5:0]  | B[15:0] | 16             |
+| Intel Cascade Lake          | `93*2 = 186`         | T[5:0]  | B[18:3] | 16             |
+| Intel Skylake               | `93*2 = 186`         | T[5:0]  | B[18:3] | 16             |
+| Intel Haswell               | `93*2 = 186`         | T[5:0]  | B[19:4] | 16             |
+| Intel Ivy Bridge            | `93*2 = 186`         | T[5:0]  | B[19:4] | 16             |
+| Loongson LA664              | `96*2 = 192`         | T[2:9]  | B[2:9]  | 4              |
 
 ## Qualcomm Oryon
 
@@ -46,7 +52,7 @@ Overview:
 - PHT: 6 tables, see [Result of Dissecting Conditional Branch Predictors of Apple Firestorm and Qualcomm Oryon](https://github.com/jiegec/cpu-micro-benchmarks/blob/master/reports/dissecting_cbp_of_apple_firestorm_and_qualcomm_oryon/README.md)
 - Source: Dissecting Conditional Branch Predictors of Apple Firestorm and Qualcomm Oryon for Software Optimization and Architectural Analysis
 
-## Apple Firestorm
+## Apple M1 P-Core (Firestorm)
 
 - PHRT: 100 bits
 - PHRB: 28 bits
@@ -55,12 +61,37 @@ Overview:
 - PHT: 6 tables, see [Result of Dissecting Conditional Branch Predictors of Apple Firestorm and Qualcomm Oryon](https://github.com/jiegec/cpu-micro-benchmarks/blob/master/reports/dissecting_cbp_of_apple_firestorm_and_qualcomm_oryon/README.md)
 - Source: Dissecting Conditional Branch Predictors of Apple Firestorm and Qualcomm Oryon for Software Optimization and Architectural Analysis
 
-## Apple Icestorm
+## Apple M2 P-Core (Avalanche)
+
+- PHRT: 100 bits
+- PHRB: 28 bits
+- PHRT is updated upon taken branch: `PHRTnew = (PHRTold << 2) xor T[31:2]`
+- PHRB is updated upon taken branch: `PHRBnew = (PHRBold << 2) xor B[5:2]`
+- Source: iEnFlow: Endogenous Control-Flow Attacks via Conditional Branch Prediction on Apple Silicon
+
+## Apple M3 P-Core
+
+- PHRT: 120 bits
+- PHRB: 28 bits
+- PHRT is updated upon taken branch: `PHRTnew = (PHRTold << 2) xor T[31:2]`
+- PHRB is updated upon taken branch: `PHRBnew = (PHRBold << 2) xor B[5:2]`
+- Source: iEnFlow: Endogenous Control-Flow Attacks via Conditional Branch Prediction on Apple Silicon
+
+## Apple M4 P-Core
+
+- PHRT: 120 bits
+- PHRB: 28 bits
+- PHRT is updated upon taken branch: `PHRTnew = (PHRTold << 2) xor T[31:2]`
+- PHRB is updated upon taken branch: `PHRBnew = (PHRBold << 2) xor B[5:2]`
+- Source: iEnFlow: Endogenous Control-Flow Attacks via Conditional Branch Prediction on Apple Silicon
+
+## Apple M1 E-Core (Icestorm) / Apple M2 E-Core (Blizzard) / Apple M3 E-Core / Apple M4 E-Core
 
 - PHRT: 60 bits
 - PHRB: 16 bits
 - PHRT is updated upon taken branch: `PHRTnew = (PHRTold << 2) xor T[47:2]`
 - PHRB is updated upon taken branch: `PHRBnew = (PHRBold << 2) xor B[5:2]`
+- Source: iEnFlow: Endogenous Control-Flow Attacks via Conditional Branch Prediction on Apple Silicon
 - Source: [Jiajie Chen](https://github.com/jiegec)
 
 ## ARM Neoverse V3
