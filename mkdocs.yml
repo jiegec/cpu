@@ -67,6 +67,7 @@ theme:
     - search.highlight
     - search.share
 plugins:
+  - rss
   - git-revision-date-localized:
       enable_creation_date: true
   - git-authors
